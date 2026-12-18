@@ -1,5 +1,0 @@
-Task,Model,Run,Learning Rate,Validation Metric,Validation Performance (%),Training Time (min),Inference Time (ms/image),Model Size (MiB),Selected
-Semantic Segmentation,U-Net with ResNet34 Encoder,semantic_experiment_01,0.0001,Mean IoU,80.80132413215286,15.634247410933328,4.883331756795552,91.3433,True
-Semantic Segmentation,U-Net with ResNet34 Encoder,semantic_experiment_02,0.0003,Mean IoU,79.38398841169105,15.998389714199991,4.730017832882723,91.3433,False
-Instance Segmentation,Mask R-CNN ResNet50-FPN,instance_experiment_01,0.0001,Mask AP50-95,73.67294178721178,40.815505886050005,26.54649473233877,167.96,True
-Instance Segmentation,Mask R-CNN ResNet50-FPN,instance_experiment_02,0.0003,Mask AP50-95,69.03261698758782,37.82014579095,32.87698243071353,167.96,False

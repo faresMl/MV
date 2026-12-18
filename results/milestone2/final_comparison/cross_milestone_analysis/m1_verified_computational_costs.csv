@@ -1,8 +1,0 @@
-Operation,Time,Unit
-TRAIN feature extraction,20.798012921999998,seconds
-TRAIN/VAL standardization,0.037689251000074364,seconds
-Transformer validation experiments,0.927832748000128,seconds
-TEST feature extraction,7.072111931588965,ms/image
-TEST standardization,0.005652077405305089,ms/image
-TEST KNN prediction,0.5662353090760747,ms/image
-Estimated combined TEST pipeline,7.643999318070344,ms/image
