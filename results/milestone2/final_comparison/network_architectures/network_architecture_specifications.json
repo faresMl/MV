@@ -1,0 +1,74 @@
+[
+    {
+        "Architecture": "M1 Frozen Swin-Tiny",
+        "Pretrained Weights": "ImageNet-1K V1",
+        "Input": "3 x 224 x 224",
+        "Output": "768 features",
+        "Fine-tuning": "None",
+        "New Head": "Identity",
+        "Total Parameters": 27519354,
+        "Trainable Parameters": 0,
+        "Frozen Parameters": 27519354,
+        "Trainable Percentage": 0.0
+    },
+    {
+        "Architecture": "ResNet-50",
+        "Pretrained Weights": "ImageNet-1K V1",
+        "Input": "3 x 224 x 224",
+        "Output": "37 logits",
+        "Fine-tuning": "Layer 4",
+        "New Head": "Dropout + Linear(2048, 37)",
+        "Total Parameters": 23583845,
+        "Trainable Parameters": 15040549,
+        "Frozen Parameters": 8543296,
+        "Trainable Percentage": 63.77479584011853
+    },
+    {
+        "Architecture": "Swin-Tiny",
+        "Pretrained Weights": "ImageNet-1K V1",
+        "Input": "3 x 224 x 224",
+        "Output": "37 logits",
+        "Fine-tuning": "Stage 4 + LayerNorm",
+        "New Head": "Dropout + Linear(768, 37)",
+        "Total Parameters": 27547807,
+        "Trainable Parameters": 14213845,
+        "Frozen Parameters": 13333962,
+        "Trainable Percentage": 51.59701097078254
+    },
+    {
+        "Architecture": "EfficientNet-B0",
+        "Pretrained Weights": "ImageNet-1K V1",
+        "Input": "3 x 224 x 224",
+        "Output": "37 logits",
+        "Fine-tuning": "MBConv Stage 7 + Final Conv",
+        "New Head": "Dropout + Linear(1280, 37)",
+        "Total Parameters": 4054945,
+        "Trainable Parameters": 1176789,
+        "Frozen Parameters": 2878156,
+        "Trainable Percentage": 29.021084133077018
+    },
+    {
+        "Architecture": "U-Net + ResNet-34",
+        "Pretrained Weights": "ImageNet-1K V1",
+        "Input": "3 x 256 x 256",
+        "Output": "3 x 256 x 256 logits",
+        "Fine-tuning": "Full pretrained encoder",
+        "New Head": "U-Net Decoder + Conv2d(32, 3, 1)",
+        "Total Parameters": 23924771,
+        "Trainable Parameters": 23924771,
+        "Frozen Parameters": 0,
+        "Trainable Percentage": 100.0
+    },
+    {
+        "Architecture": "Mask R-CNN + ResNet-50 FPN",
+        "Pretrained Weights": "COCO_V1",
+        "Input": "3 x 256 x 256",
+        "Output": "Boxes, labels, scores, masks",
+        "Fine-tuning": "Layers 2-4, FPN, RPN, RoI heads",
+        "New Head": "FastRCNNPredictor + MaskRCNNPredictor",
+        "Total Parameters": 43922395,
+        "Trainable Parameters": 43699995,
+        "Frozen Parameters": 222400,
+        "Trainable Percentage": 99.49365238393763
+    }
+]

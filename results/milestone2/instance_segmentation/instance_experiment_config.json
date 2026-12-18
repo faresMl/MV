@@ -1,0 +1,35 @@
+{
+    "model": "Mask R-CNN ResNet50-FPN",
+    "pretrained_weights": "COCO_V1",
+    "backbone": "ResNet50-FPN",
+    "num_classes": 2,
+    "foreground_class": "Pet",
+    "input_size": [
+        3,
+        256,
+        256
+    ],
+    "internal_min_size": 256,
+    "internal_max_size": 256,
+    "internal_normalization": true,
+    "optimizer": "AdamW",
+    "loss": "Built-in Mask R-CNN Multi-task Loss",
+    "selection_metric": "Validation Mask AP (0.50:0.95)",
+    "learning_rates": [
+        0.0001,
+        0.0003
+    ],
+    "mask_threshold": 0.5,
+    "ap_score_threshold": 0.001,
+    "max_detections_per_image": 100,
+    "ap_evaluator": "pycocotools",
+    "mixed_precision_training": true,
+    "evaluation_precision": "FP32",
+    "border_included": false,
+    "batch_size": 4,
+    "weight_decay": 0.0001,
+    "max_epochs": 20,
+    "patience": 5,
+    "seed": 42,
+    "trainable_backbone_layers": 3
+}

@@ -1,0 +1,4 @@
+Split,Original Images,Valid Images,Excluded Images,Retention Rate (%)
+TRAIN,2944,2937,7,99.76222826086956
+VAL,736,736,0,100.0
+TEST,3669,3662,7,99.80921231943309

@@ -1,0 +1,40 @@
+{
+    "model_name": "Swin-Tiny",
+    "selected_source": "Original Baseline",
+    "checkpoint_path": "/content/drive/MyDrive/CSE480_Project/results/milestone2/classification/checkpoints/baseline_swin_tiny_best.pth",
+    "checkpoint_sha256": "05de8cdb1a6039715578998f10bdea488580ad7b19924e0152a7e32723d20a16",
+    "config": {
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0001,
+        "batch_size": 32,
+        "dropout": 0.2,
+        "label_smoothing": 0.0,
+        "unfrozen_stages": 1,
+        "max_epochs": 20,
+        "patience": 5,
+        "seed": 42
+    },
+    "best_epoch": 13,
+    "test_samples": 3669,
+    "test_accuracy": 93.37694194603434,
+    "test_macro_f1": 0.9322104168497144,
+    "test_macro_precision": 0.9347514404162159,
+    "test_macro_recall": 0.9332915261221099,
+    "test_loss": 0.28486554529286584,
+    "correct_predictions": 3426,
+    "incorrect_predictions": 243,
+    "inference_ms_per_image": 4.16664001008502,
+    "evaluation_batch_size": 32,
+    "training_time_minutes": 10.0019013036,
+    "hardware": "Tesla T4",
+    "inference_precision": "FP32",
+    "inference_timing_scope": "Synchronized model forward pass only; excludes preprocessing and data transfer.",
+    "model_statistics": {
+        "Total Parameters": 27547807,
+        "Trainable Parameters": 14213845,
+        "Frozen Parameters": 13333962,
+        "Trainable Percentage": 51.59701097078254,
+        "Model Size (MiB)": 105.30636215209961
+    },
+    "test_evaluated": true
+}

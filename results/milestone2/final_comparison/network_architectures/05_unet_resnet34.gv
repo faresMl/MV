@@ -1,0 +1,83 @@
+digraph unet_resnet34 {
+	graph [bgcolor=white dpi=300 fontcolor="#172B4D" fontname="DejaVu Sans" fontsize=20 label="U-Net with ResNet-34 Encoder
+Semantic segmentation | Full encoder fine-tuning
+" labeljust=c labelloc=t nodesep=0.45 outputorder=edgesfirst pad=0.25 rankdir=TB ranksep=0.48 splines=ortho]
+	node [fontname="DejaVu Sans" fontsize=12 height=0.55 margin="0.22,0.15" penwidth=1.15 shape=box style="rounded,filled"]
+	edge [arrowsize=0.7 color="#64748B" fontname="DejaVu Sans" fontsize=10 penwidth=1.35]
+	nodesep=0.85 ranksep=0.65
+	input [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD><FONT POINT-SIZE="13"><B>Input Image</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="11">RGB | 3 x 256 x 256</FONT></TD></TR></TABLE>> color="#C3A16A" fillcolor="#F8F0E1" fontcolor="#795B2C" width=2.9]
+	e1 [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD><FONT POINT-SIZE="13"><B>Encoder Stem</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="11">64 x 128 x 128</FONT></TD></TR></TABLE>> color="#6085B3" fillcolor="#DFEAF8" fontcolor="#23466E" width=2.9]
+	e2 [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD><FONT POINT-SIZE="13"><B>Max Pool + Layer 1</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="11">64 x 64 x 64</FONT></TD></TR></TABLE>> color="#6085B3" fillcolor="#DFEAF8" fontcolor="#23466E" width=2.9]
+	e3 [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD><FONT POINT-SIZE="13"><B>Residual Layer 2</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="11">128 x 32 x 32</FONT></TD></TR></TABLE>> color="#6085B3" fillcolor="#DFEAF8" fontcolor="#23466E" width=2.9]
+	e4 [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD><FONT POINT-SIZE="13"><B>Residual Layer 3</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="11">256 x 16 x 16</FONT></TD></TR></TABLE>> color="#6085B3" fillcolor="#DFEAF8" fontcolor="#23466E" width=2.9]
+	bottleneck [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD><FONT POINT-SIZE="13"><B>Residual Layer 4</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="11">512 x 8 x 8</FONT></TD></TR></TABLE>> color="#6085B3" fillcolor="#DFEAF8" fontcolor="#23466E" width=2.9]
+	d1 [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD><FONT POINT-SIZE="13"><B>Decoder Block 1</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="11">256 x 16 x 16</FONT></TD></TR></TABLE>> color="#68977B" fillcolor="#E1F0E7" fontcolor="#285B3D" width=2.9]
+	d2 [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD><FONT POINT-SIZE="13"><B>Decoder Block 2</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="11">128 x 32 x 32</FONT></TD></TR></TABLE>> color="#68977B" fillcolor="#E1F0E7" fontcolor="#285B3D" width=2.9]
+	d3 [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD><FONT POINT-SIZE="13"><B>Decoder Block 3</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="11">64 x 64 x 64</FONT></TD></TR></TABLE>> color="#68977B" fillcolor="#E1F0E7" fontcolor="#285B3D" width=2.9]
+	d4 [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD><FONT POINT-SIZE="13"><B>Decoder Block 4</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="11">64 x 128 x 128</FONT></TD></TR></TABLE>> color="#68977B" fillcolor="#E1F0E7" fontcolor="#285B3D" width=2.9]
+	d5 [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD><FONT POINT-SIZE="13"><B>Upsample + DoubleConv</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="11">32 x 256 x 256</FONT></TD></TR></TABLE>> color="#68977B" fillcolor="#E1F0E7" fontcolor="#285B3D" width=2.9]
+	head [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD><FONT POINT-SIZE="13"><B>Segmentation Head</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="11">1 x 1 Conv | 32 to 3 channels</FONT></TD></TR></TABLE>> color="#68977B" fillcolor="#E1F0E7" fontcolor="#285B3D" width=2.9]
+	output [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD><FONT POINT-SIZE="13"><B>Pixel-wise Classification</B></FONT></TD></TR><TR><TD><FONT POINT-SIZE="11">3 x 256 x 256 logits<BR/>Pet | Background | Border</FONT></TD></TR></TABLE>> color="#C3A16A" fillcolor="#F8F0E1" fontcolor="#795B2C" width=2.9]
+	input -> e1
+	e1 -> e2
+	e2 -> e3
+	e3 -> e4
+	e4 -> bottleneck
+	{
+		rank=same
+		e1
+		d4
+	}
+	e1 -> d4 [color="#8265A8" constraint=false penwidth=1.6 style=dashed]
+	{
+		rank=same
+		e2
+		d3
+	}
+	e2 -> d3 [color="#8265A8" constraint=false penwidth=1.6 style=dashed]
+	{
+		rank=same
+		e3
+		d2
+	}
+	e3 -> d2 [color="#8265A8" constraint=false penwidth=1.6 style=dashed]
+	{
+		rank=same
+		e4
+		d1
+	}
+	e4 -> d1 [color="#8265A8" constraint=false penwidth=1.6 style=dashed]
+	{
+		rank=same
+		input
+		d5
+	}
+	bottleneck -> d1 [constraint=false]
+	d1 -> d2 [constraint=false]
+	d2 -> d3 [constraint=false]
+	d3 -> d4 [constraint=false]
+	d4 -> d5 [constraint=false]
+	d5 -> head [constraint=false]
+	head -> output
+	{
+		rank=same
+		input
+		d5
+		head
+	}
+	{
+		rank=same
+		e1
+		d4
+		output
+	}
+	decoder_note [label="Decoder blocks: 1 x 1 projection, bilinear upsampling,
+skip concatenation and DoubleConv.
+Purple dashed arrows represent skip connections." fontcolor="#475569" fontsize=10 shape=plain]
+	bottleneck -> decoder_note [minlen=2 style=invis]
+	parameter_summary [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7"><TR><TD COLSPAN="3"><FONT POINT-SIZE="12"><B>PARAMETER DISTRIBUTION</B></FONT></TD></TR><TR><TD>Total</TD><TD>Trainable</TD><TD>Frozen</TD></TR><TR><TD><B>23,924,771</B></TD><TD><B>23,924,771</B></TD><TD><B>0</B></TD></TR></TABLE>> fontcolor="#172B4D" shape=plain]
+	decoder_note -> parameter_summary [minlen=2 style=invis]
+	output -> parameter_summary [minlen=2 style=invis]
+	legend [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="4" CELLPADDING="4"><TR><TD BGCOLOR="#DFEAF8" WIDTH="24" HEIGHT="15"></TD><TD ALIGN="LEFT">Fine-tuned pretrained</TD></TR><TR><TD BGCOLOR="#E1F0E7" WIDTH="24" HEIGHT="15"></TD><TD ALIGN="LEFT">Newly initialized</TD></TR><TR><TD BGCOLOR="#F8F0E1" WIDTH="24" HEIGHT="15"></TD><TD ALIGN="LEFT">Processing / I/O</TD></TR></TABLE>> fontcolor="#475569" fontsize=10 shape=plain]
+	parameter_summary -> legend [style=invis]
+}

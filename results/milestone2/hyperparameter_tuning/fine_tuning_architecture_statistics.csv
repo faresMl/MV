@@ -1,0 +1,4 @@
+Unfrozen Stages,First Trainable Module,Total Parameters,Trainable Parameters,Frozen Parameters,Trainable Percentage,Model Size (MiB),Output Shape,Status
+1,7,27547807,14213845,13333962,51.59701097078254,105.30636215209961,"(1, 37)",Passed
+2,5,27547807,26055517,1492290,94.58290817849856,105.30636215209961,"(1, 37)",Passed
+3,3,27547807,27243721,304086,98.89615169730207,105.30636215209961,"(1, 37)",Passed

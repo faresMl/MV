@@ -1,0 +1,6 @@
+Image Name,Ground Truth Pet Pixels,Semantic Intersection,Semantic Union,Semantic Pet IoU,Instance Intersection,Instance Union,Instance Pet IoU,IoU Difference (pp),Better Model
+Bengal_30,1956,1619,2055,0.7878345498783454,0,1956,0.0,78.78345498783455,Semantic
+miniature_pinscher_76,1678,1277,1844,0.6925162689804772,0,1678,0.0,69.25162689804772,Semantic
+Bengal_44,2218,1574,2304,0.6831597222222222,0,2218,0.0,68.31597222222221,Semantic
+scottish_terrier_92,878,601,903,0.6655592469545958,0,878,0.0,66.55592469545958,Semantic
+wheaten_terrier_87,1504,1345,1695,0.7935103244837758,1368,9551,0.1432310752800754,65.02792492037004,Semantic

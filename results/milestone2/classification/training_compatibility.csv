@@ -1,0 +1,4 @@
+Model,Batch Size,Output Shape,Batch Loss,Finite Gradients,Frozen Gradients Absent,Weights Updated,Execution Time (s),Peak Allocated GPU Memory (GiB),Peak Reserved GPU Memory (GiB),Status
+ResNet-50,32,"(32, 37)",3.72039794921875,True,True,True,3.2614690170003087,0.35146045684814453,0.376953125,Passed
+Swin-Tiny,32,"(32, 37)",3.73126220703125,True,True,True,0.425406447000114,0.472501277923584,0.677734375,Passed
+EfficientNet-B0,32,"(32, 37)",3.60833740234375,True,True,True,2.842067480999958,0.20564508438110352,0.314453125,Passed

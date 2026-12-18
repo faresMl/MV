@@ -1,0 +1,3 @@
+Model,Validation Accuracy (%),Validation Macro F1,Test Accuracy (%),Test Macro F1,Correct Test Predictions,Incorrect Test Predictions
+M1 - Frozen Swin-Tiny + K-NN,92.25543478260869,0.9223034500100195,90.13355137639684,0.8992803457215822,3307,362
+M2 - Fine-Tuned Swin-Tiny,95.65217391304348,0.9569986316631884,93.37694194603434,0.9322104168497144,3426,243
