@@ -1,0 +1,33 @@
+{
+    "model_name": "Mask R-CNN ResNet50-FPN",
+    "selected_run": "instance_experiment_01",
+    "selection_metric": "Validation Mask AP (0.50:0.95)",
+    "selection_rule": "Highest validation Mask AP50-95; lower learning rate in case of an exact tie.",
+    "config": {
+        "batch_size": 4,
+        "weight_decay": 0.0001,
+        "max_epochs": 20,
+        "patience": 5,
+        "seed": 42,
+        "trainable_backbone_layers": 3,
+        "learning_rate": 0.0001
+    },
+    "checkpoint_path": "/content/drive/MyDrive/CSE480_Project/results/milestone2/instance_segmentation/checkpoints/instance_experiment_01_best.pth",
+    "best_epoch": 11,
+    "epochs_completed": 16,
+    "validation_box_ap_50": 0.9959608385398923,
+    "validation_box_ap_50_95": 0.7833252816042682,
+    "validation_mask_ap_50": 0.9894467267173863,
+    "validation_mask_ap_50_95": 0.7367294178721178,
+    "training_time_minutes": 40.815505886050005,
+    "inference_time_ms_per_image": 26.546494732338772,
+    "total_parameters": 43922395,
+    "trainable_parameters": 43699995,
+    "model_size_mib": 167.95591354370117,
+    "mask_threshold": 0.5,
+    "ap_score_threshold": 0.001,
+    "max_detections_per_image": 100,
+    "border_included": false,
+    "total_experiments": 2,
+    "test_evaluated": false
+}

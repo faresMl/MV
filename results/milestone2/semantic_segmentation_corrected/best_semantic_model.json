@@ -1,0 +1,25 @@
+{
+    "model_name": "U-Net with ResNet34 Encoder",
+    "selected_run": "semantic_experiment_01",
+    "config": {
+        "batch_size": 16,
+        "weight_decay": 0.0001,
+        "max_epochs": 20,
+        "patience": 5,
+        "seed": 42,
+        "learning_rate": 0.0001
+    },
+    "checkpoint_path": "/content/drive/MyDrive/CSE480_Project/results/milestone2/semantic_segmentation_corrected/checkpoints/semantic_experiment_01_best.pth",
+    "best_epoch": 11,
+    "epochs_completed": 16,
+    "validation_mean_iou": 0.8080132413215285,
+    "validation_pet_iou": 0.8953638629014419,
+    "validation_background_iou": 0.9472489374186778,
+    "validation_border_iou": 0.5814269236444658,
+    "validation_pixel_accuracy": 0.9393244411634363,
+    "training_time_minutes": 15.634247410933328,
+    "inference_ms_per_image": 4.883331756795552,
+    "selection_metric": "Validation Mean IoU",
+    "total_experiments": 2,
+    "test_evaluated": false
+}

@@ -1,0 +1,27 @@
+Run,Column,Original,Reproduced,Status
+semantic_experiment_01,Best Epoch,11,11,Passed
+semantic_experiment_02,Best Epoch,12,12,Passed
+semantic_experiment_01,Epochs Completed,16,16,Passed
+semantic_experiment_02,Epochs Completed,17,17,Passed
+semantic_experiment_01,Validation Mean IoU,80.80132413215286,80.80132413215286,Passed
+semantic_experiment_02,Validation Mean IoU,79.38398841169105,79.38398841169105,Passed
+semantic_experiment_01,Validation Pet IoU,89.5363862901442,89.5363862901442,Passed
+semantic_experiment_02,Validation Pet IoU,87.55866245022548,87.55866245022548,Passed
+semantic_experiment_01,Validation Background IoU,94.72489374186776,94.72489374186777,Passed
+semantic_experiment_02,Validation Background IoU,93.71359926108724,93.71359926108723,Passed
+semantic_experiment_01,Validation Border IoU,58.14269236444658,58.14269236444658,Passed
+semantic_experiment_02,Validation Border IoU,56.87970352376048,56.87970352376048,Passed
+semantic_experiment_01,Validation Pixel Accuracy,93.93244411634365,93.93244411634363,Passed
+semantic_experiment_02,Validation Pixel Accuracy,93.08518119480298,93.085181194803,Passed
+semantic_experiment_01,Selected,True,True,Passed
+semantic_experiment_02,Selected,False,False,Passed
+semantic_experiment_01,TEST Mean IoU (%),80.79,80.7901754750338,Passed
+semantic_experiment_02,TEST Mean IoU (%),,,Passed
+semantic_experiment_01,TEST Pet IoU (%),89.0783,89.07834871737985,Passed
+semantic_experiment_02,TEST Pet IoU (%),,,Passed
+semantic_experiment_01,TEST Background IoU (%),93.99,93.98795847992092,Passed
+semantic_experiment_02,TEST Background IoU (%),,,Passed
+semantic_experiment_01,TEST Border IoU (%),59.3,59.304219227800594,Passed
+semantic_experiment_02,TEST Border IoU (%),,,Passed
+semantic_experiment_01,TEST Pixel Accuracy (%),93.56,93.55590253628908,Passed
+semantic_experiment_02,TEST Pixel Accuracy (%),,,Passed

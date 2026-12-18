@@ -1,0 +1,67 @@
+{
+    "seed": 42,
+    "image_size": 256,
+    "num_classes": 3,
+    "class_names": [
+        "Pet",
+        "Background",
+        "Border"
+    ],
+    "mask_label_mapping": {
+        "1": 0,
+        "2": 1,
+        "3": 2
+    },
+    "image_interpolation": "bicubic",
+    "mask_interpolation": "nearest",
+    "image_mean": [
+        0.485,
+        0.456,
+        0.406
+    ],
+    "image_std": [
+        0.229,
+        0.224,
+        0.225
+    ],
+    "horizontal_flip_probability": 0.5,
+    "rotation_degrees": 10,
+    "rotation_image_interpolation": "bilinear",
+    "rotation_mask_interpolation": "nearest",
+    "rotation_image_fill": [
+        124,
+        116,
+        104
+    ],
+    "rotation_mask_fill_original_label": 2,
+    "brightness": 0.2,
+    "contrast": 0.2,
+    "saturation": 0.1,
+    "initial_batch_size": 16,
+    "num_workers": 2,
+    "original_split_sizes": {
+        "train": 2944,
+        "val": 736,
+        "test": 3669
+    },
+    "split_sizes": {
+        "train": 2937,
+        "val": 736,
+        "test": 3662
+    },
+    "excluded_annotations": {
+        "train": 7,
+        "val": 0,
+        "test": 7,
+        "total": 14
+    },
+    "annotation_quality_policy": "Exclude images without pet pixels in the original trimap",
+    "annotation_audit_source": "/content/drive/MyDrive/CSE480_Project/results/milestone2/instance_segmentation/instance_annotation_audit.csv",
+    "excluded_annotations_source": "/content/drive/MyDrive/CSE480_Project/results/milestone2/instance_segmentation/instance_excluded_annotations.csv",
+    "shared_instance_annotation_policy": true,
+    "original_split_files_preserved": true,
+    "original_dataset_files_preserved": true,
+    "original_semantic_results_preserved": true,
+    "training_augmentation_only": true,
+    "synchronized_spatial_augmentation": true
+}

@@ -1,0 +1,20 @@
+{
+    "model": "U-Net with ResNet-34",
+    "required_table": "Table 2.2",
+    "test_images": 3662,
+    "evaluated_pixels": 239992832,
+    "recomputed_metrics": {
+        "Pet IoU (%)": 89.07834871737985,
+        "Background IoU (%)": 93.98795847992093,
+        "Border IoU (%)": 59.304219227800594,
+        "Mean IoU (%)": 80.7901754750338,
+        "Pixel Accuracy (%)": 93.55590253628908
+    },
+    "verified_metrics": 5,
+    "total_metrics": 5,
+    "verification_tolerance_pp": 0.01,
+    "execution_time_seconds": 4.14972891299999,
+    "training_performed": false,
+    "inference_performed": false,
+    "gpu_computation": false
+}

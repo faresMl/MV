@@ -1,0 +1,7 @@
+Architecture,Pretrained Weights,Input,Output,Fine-tuning,New Head,Total Parameters,Trainable Parameters,Frozen Parameters,Trainable Percentage
+M1 Frozen Swin-Tiny,ImageNet-1K V1,3 x 224 x 224,768 features,None,Identity,27519354,0,27519354,0.0
+ResNet-50,ImageNet-1K V1,3 x 224 x 224,37 logits,Layer 4,"Dropout + Linear(2048, 37)",23583845,15040549,8543296,63.77479584011853
+Swin-Tiny,ImageNet-1K V1,3 x 224 x 224,37 logits,Stage 4 + LayerNorm,"Dropout + Linear(768, 37)",27547807,14213845,13333962,51.59701097078254
+EfficientNet-B0,ImageNet-1K V1,3 x 224 x 224,37 logits,MBConv Stage 7 + Final Conv,"Dropout + Linear(1280, 37)",4054945,1176789,2878156,29.021084133077018
+U-Net + ResNet-34,ImageNet-1K V1,3 x 256 x 256,3 x 256 x 256 logits,Full pretrained encoder,"U-Net Decoder + Conv2d(32, 3, 1)",23924771,23924771,0,100.0
+Mask R-CNN + ResNet-50 FPN,COCO_V1,3 x 256 x 256,"Boxes, labels, scores, masks","Layers 2-4, FPN, RPN, RoI heads",FastRCNNPredictor + MaskRCNNPredictor,43922395,43699995,222400,99.49365238393763

@@ -1,0 +1,19 @@
+{
+    "model_name": "Swin-Tiny",
+    "checkpoint_path": "/content/drive/MyDrive/CSE480_Project/results/milestone2/classification/checkpoints/baseline_swin_tiny_best.pth",
+    "validation_accuracy": 95.65217391304348,
+    "validation_macro_f1": 0.9569986316631884,
+    "best_epoch": 13,
+    "baseline_config": {
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0001,
+        "batch_size": 32,
+        "max_epochs": 20,
+        "patience": 5,
+        "dropout": 0.2,
+        "label_smoothing": 0.0,
+        "seed": 42
+    },
+    "selection_metric": "Validation Accuracy",
+    "tie_breaker": "Validation Macro F1"
+}

@@ -1,0 +1,10 @@
+Hyperparameter,Selected Value
+learning_rate,0.0001
+weight_decay,0.0001
+batch_size,32.0
+dropout,0.2
+label_smoothing,0.0
+unfrozen_stages,1.0
+max_epochs,20.0
+patience,5.0
+seed,42.0
