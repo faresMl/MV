@@ -1,2 +1,0 @@
-Model,Total Parameters,Trainable Parameters,Frozen Parameters,Encoder Parameters,Decoder Parameters,Model Size (MiB)
-U-Net with ResNet34 Encoder,23924771,23924771,0,21284672,2640099,91.34328842163086

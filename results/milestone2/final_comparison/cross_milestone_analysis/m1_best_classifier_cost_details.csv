@@ -1,2 +1,0 @@
-Model,K,Metric,Frozen Parameters,Trainable Parameters,FP32 Parameter Storage Estimate (MiB),Training Feature Storage (MiB),Total Cached Feature Storage (MiB),Feature Extraction (ms/image),Preprocessing and Extraction (ms/image),VAL K-NN Prediction (ms/image),Estimated Combined VAL Time (ms/image),Training Time,Timing Note
-Frozen Swin-Tiny + K-NN,5,Cosine,27519354,0,104.9780044555664,17.25,43.060546875,5.186018386855153,7.249442970336084,0.6916940258151435,7.9411369961512275,Not recorded,Sum of separately measured GPU and CPU stages

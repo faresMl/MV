@@ -1,4 +1,0 @@
-method,feature_count,classifier,k,metric,selection_seconds,prediction_ms_per_image,timing_split,test_prediction_ms_per_image,feature_storage_bytes,hardware,cpu_threads,extraction_note
-mRMR-20,20,knn,15,cosine,177.07667524400006,1.5918079429347334,val,0.972059014717866,1175840,Intel(R) Xeon(R) CPU @ 2.20GHz,2,Uses cached original features. Reduced dimensionality does not imply reduced backbone extraction cost.
-mRMR-50,50,knn,15,cosine,362.82663685500006,1.1992439307067817,val,0.3817033063505443,2939600,Intel(R) Xeon(R) CPU @ 2.20GHz,2,Uses cached original features. Reduced dimensionality does not imply reduced backbone extraction cost.
-mRMR-100,100,knn,15,cosine,681.8778516500001,0.9653155244566476,val,0.3508967527937768,5879200,Intel(R) Xeon(R) CPU @ 2.20GHz,2,Uses cached original features. Reduced dimensionality does not imply reduced backbone extraction cost.

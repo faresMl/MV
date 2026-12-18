@@ -1,4 +1,0 @@
-Model,Test Samples,TEST Accuracy (%),TEST Macro F1,TEST Loss,Correct Predictions,Incorrect Predictions,TEST Inference Time (ms/image),Hardware,Evaluation Batch Size,Precision,Timing Scope
-ResNet-50,3669,89.99727446170618,0.8977099739029359,0.3533177442074992,3302,367,3.2062124597986577,Tesla T4,32,FP32,Synchronized model forward pass only
-EfficientNet-B0,3669,91.95966203325156,0.9179957612090185,0.2736479134051879,3374,295,1.47335092095928,Tesla T4,32,FP32,Synchronized model forward pass only
-Swin-Tiny,3669,93.37694194603434,0.9322104168497144,0.28486554529286584,3426,243,4.16664001008502,Tesla T4,32,FP32,Synchronized model forward pass only
