@@ -1,0 +1,44 @@
+[
+    {
+        "feature_count": 20,
+        "selected_on_val": false,
+        "classifier_k": 15,
+        "metric": "cosine",
+        "test_accuracy": 0.8059416734805124,
+        "test_macro_f1": 0.8005901613152162,
+        "correct_predictions": 2957,
+        "total_predictions": 3669,
+        "prediction_seconds": 3.5664845249998507,
+        "prediction_ms_per_image": 0.972059014717866,
+        "standardization_ms_per_image": 0.000722721177443693,
+        "improvement_over_all_pp": 30.253475061324608
+    },
+    {
+        "feature_count": 50,
+        "selected_on_val": false,
+        "classifier_k": 15,
+        "metric": "cosine",
+        "test_accuracy": 0.8689016080675933,
+        "test_macro_f1": 0.8635971535973208,
+        "correct_predictions": 3188,
+        "total_predictions": 3669,
+        "prediction_seconds": 1.4004694310001469,
+        "prediction_ms_per_image": 0.3817033063505443,
+        "standardization_ms_per_image": 0.000867362223995568,
+        "improvement_over_all_pp": 36.549468520032704
+    },
+    {
+        "feature_count": 100,
+        "selected_on_val": true,
+        "classifier_k": 15,
+        "metric": "cosine",
+        "test_accuracy": 0.8920686835650041,
+        "test_macro_f1": 0.8889310381609008,
+        "correct_predictions": 3273,
+        "total_predictions": 3669,
+        "prediction_seconds": 1.2874401860003672,
+        "prediction_ms_per_image": 0.35089675279377686,
+        "standardization_ms_per_image": 0.0005653818479160178,
+        "improvement_over_all_pp": 38.866176069773786
+    }
+]

@@ -1,0 +1,46 @@
+{
+    "split": "val",
+    "config": {
+        "architecture": "Swin-Tiny",
+        "library": "torchvision",
+        "weights": "Swin_T_Weights.IMAGENET1K_V1",
+        "resolution": [
+            224,
+            224
+        ],
+        "interpolation": "bicubic",
+        "resize_mode": "direct_resize",
+        "mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "std": [
+            0.229,
+            0.224,
+            0.225
+        ],
+        "classification_head": "Identity",
+        "total_parameters": 27519354,
+        "trainable_parameters": 0,
+        "feature_count": 768,
+        "dtype": "float32"
+    },
+    "hardware": {
+        "device": "cuda",
+        "gpu": "Tesla T4",
+        "pytorch_version": "2.14.1+cu130",
+        "torchvision_version": "0.29.1+cu130",
+        "batch_size": 32,
+        "num_workers": 2
+    },
+    "timings": {
+        "n_images": 736,
+        "feature_count": 768,
+        "inference_seconds": 4.00229115699949,
+        "total_seconds": 6.530564789999971,
+        "inference_ms_per_image": 5.437895593749308,
+        "total_ms_per_image": 8.873049986413005,
+        "peak_gpu_memory_mib": 577.04052734375
+    }
+}

@@ -1,0 +1,106 @@
+{
+    "total_images": 7349,
+    "total_features": 9412,
+    "method_dimensions": {
+        "handcrafted": 8544,
+        "transformer": 768,
+        "bovw": 100
+    },
+    "feature_ranges": {
+        "color": [
+            0,
+            90
+        ],
+        "lbp": [
+            90,
+            260
+        ],
+        "glcm": [
+            260,
+            300
+        ],
+        "hog": [
+            300,
+            8400
+        ],
+        "pooled_hog": [
+            8400,
+            8544
+        ],
+        "swin_tiny": [
+            8544,
+            9312
+        ],
+        "sift_bovw": [
+            9312,
+            9412
+        ]
+    },
+    "split_information": {
+        "train": {
+            "shape": [
+                2944,
+                9412
+            ],
+            "dtype": "float64",
+            "memory_bytes": 221671424,
+            "concatenation_seconds": 0.13925920200006203
+        },
+        "val": {
+            "shape": [
+                736,
+                9412
+            ],
+            "dtype": "float64",
+            "memory_bytes": 55417856,
+            "concatenation_seconds": 0.018224430000032044
+        },
+        "test": {
+            "shape": [
+                3669,
+                9412
+            ],
+            "dtype": "float64",
+            "memory_bytes": 276261024,
+            "concatenation_seconds": 0.08548965099998895
+        }
+    },
+    "extraction_costs": [
+        {
+            "method": "handcrafted",
+            "feature_count": 8544,
+            "extraction_ms_per_image": 65.88149068050186,
+            "pipeline_ms_per_image": 71.90451607211997,
+            "feature_storage_bytes": 502318848,
+            "hardware": "CPU"
+        },
+        {
+            "method": "transformer",
+            "feature_count": 768,
+            "extraction_ms_per_image": 5.186018386855153,
+            "pipeline_ms_per_image": 7.249442970336084,
+            "feature_storage_bytes": 22576128,
+            "hardware": "Tesla T4 GPU"
+        },
+        {
+            "method": "bovw",
+            "feature_count": 100,
+            "extraction_ms_per_image": 30.815945117838467,
+            "pipeline_ms_per_image": 38.53754031622645,
+            "feature_storage_bytes": 2939600,
+            "hardware": "CPU"
+        },
+        {
+            "method": "all",
+            "feature_count": 9412,
+            "extraction_ms_per_image": 101.88345418519548,
+            "pipeline_ms_per_image": 117.6914993586825,
+            "feature_storage_bytes": 553350304,
+            "hardware": "CPU + GPU"
+        }
+    ],
+    "standardized": false,
+    "selected_bovw_vocabulary": 100,
+    "test_classification_evaluated": false,
+    "timing_note": "Different hardware and timing boundaries; ALL extraction cost is the sum of individual method costs, excluding concatenation."
+}

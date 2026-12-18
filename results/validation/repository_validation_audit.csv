@@ -1,0 +1,42 @@
+Check,Status,Details
+Required directory: src,PASS,
+Required directory: tests,PASS,
+Required directory: features,PASS,
+Required directory: results,PASS,
+Required directory: notebooks,PASS,
+Required directory: report,PASS,
+01_Dataset_Preparation.ipynb,PASS,10 cells
+02_Preprocessing.ipynb,PASS,48 cells
+03_Handcrafted_Features.ipynb,PASS,44 cells
+05_Final_Handcrafted_Features.ipynb,PASS,5 cells
+06_Frozen_Transformer.ipynb,PASS,8 cells
+07_Bag_of_Visual_Words.ipynb,PASS,9 cells
+08_Feature_Integration.ipynb,PASS,4 cells
+09_Classification.ipynb,PASS,8 cells
+10_mRMR_Feature_Selection.ipynb,PASS,7 cells
+11_Milestone_1_Demo.ipynb,PASS,3 cells
+M2_01_Classification.ipynb,PASS,21 cells
+M2_02_Hyperparameter_Tuning.ipynb,PASS,24 cells
+M2_03_Semantic_Segmentation.ipynb,PASS,10 cells
+M2_04_Instance_Segmentation.ipynb,PASS,11 cells
+M2_05_Final_Comparison.ipynb,PASS,22 cells
+M2_06_Demonstration.ipynb,PASS,3 cells
+Total notebook count,PASS,16
+src/milestone1/classification.py,PASS,Valid Python syntax
+src/milestone1/handcrafted.py,PASS,Valid Python syntax
+src/milestone1/preprocessing.py,PASS,Valid Python syntax
+src/milestone2/__init__.py,PASS,Valid Python syntax
+src/milestone2/data_validation.py,PASS,Valid Python syntax
+src/milestone2/metrics.py,PASS,Valid Python syntax
+src/milestone2/reproduce_table.py,PASS,Valid Python syntax
+Automated unit tests,PASS,Return code: 0
+Milestone 2 demonstration execution,PASS,8.61 seconds
+Milestone 1 demonstration execution,PASS,Table 1.2 reproduced; 9 feature sets; 36 evaluations; 74.22 seconds.
+table_2_1_classifiers.csv,PASS,
+table_2_2_semantic_segmentation.csv,PASS,
+table_2_3_instance_segmentation.csv,PASS,
+table_2_4_hyperparameter_tuning.csv,PASS,
+Required artifacts not ignored by Git,PASS,0 ignored files
+GitHub file size limit,PASS,0 oversized files
+Original main branch unchanged,PASS,
+Original Milestone 2 branch unchanged,PASS,

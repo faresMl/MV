@@ -1,0 +1,16 @@
+{
+    "search_method": "Validation-Guided Refinement",
+    "trial_number": 11,
+    "trial_name": "trial_11",
+    "config": {
+        "learning_rate": 0.00015,
+        "weight_decay": 5e-05,
+        "batch_size": 32,
+        "dropout": 0.25,
+        "label_smoothing": 0.025,
+        "unfrozen_stages": 1,
+        "max_epochs": 20,
+        "patience": 5,
+        "seed": 42
+    }
+}

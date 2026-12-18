@@ -1,0 +1,53 @@
+{
+    "20": {
+        "feature_count": 20,
+        "family_counts": {
+            "color": 0,
+            "lbp": 0,
+            "glcm": 0,
+            "hog": 0,
+            "pooled_hog": 0,
+            "transformer": 20,
+            "bovw": 0
+        },
+        "method_counts": {
+            "handcrafted": 0,
+            "transformer": 20,
+            "bovw": 0
+        }
+    },
+    "50": {
+        "feature_count": 50,
+        "family_counts": {
+            "color": 0,
+            "lbp": 0,
+            "glcm": 0,
+            "hog": 0,
+            "pooled_hog": 0,
+            "transformer": 50,
+            "bovw": 0
+        },
+        "method_counts": {
+            "handcrafted": 0,
+            "transformer": 50,
+            "bovw": 0
+        }
+    },
+    "100": {
+        "feature_count": 100,
+        "family_counts": {
+            "color": 0,
+            "lbp": 0,
+            "glcm": 0,
+            "hog": 0,
+            "pooled_hog": 0,
+            "transformer": 100,
+            "bovw": 0
+        },
+        "method_counts": {
+            "handcrafted": 0,
+            "transformer": 100,
+            "bovw": 0
+        }
+    }
+}

@@ -1,0 +1,2 @@
+Model,Split,Images,Pet IoU (%),Background IoU (%),Border IoU (%),Mean IoU (%),Pixel Accuracy (%)
+U-Net with ResNet-34,TEST,3662,89.07834871737985,93.98795847992093,59.304219227800594,80.7901754750338,93.55590253628908

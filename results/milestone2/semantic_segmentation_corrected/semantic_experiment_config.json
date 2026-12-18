@@ -1,0 +1,32 @@
+{
+    "model": "U-Net with ResNet34 Encoder",
+    "encoder": "ResNet34",
+    "encoder_weights": "IMAGENET1K_V1",
+    "encoder_fine_tuning": "Full",
+    "decoder_initialization": "Random",
+    "input_size": [
+        3,
+        256,
+        256
+    ],
+    "output_size": [
+        3,
+        256,
+        256
+    ],
+    "loss": "Pixel-wise CrossEntropyLoss",
+    "optimizer": "AdamW",
+    "selection_metric": "Validation Mean IoU",
+    "learning_rates": [
+        0.0001,
+        0.0003
+    ],
+    "mixed_precision_training": true,
+    "evaluation_precision": "FP32",
+    "iou_aggregation": "Dataset-level confusion matrix",
+    "batch_size": 16,
+    "weight_decay": 0.0001,
+    "max_epochs": 20,
+    "patience": 5,
+    "seed": 42
+}

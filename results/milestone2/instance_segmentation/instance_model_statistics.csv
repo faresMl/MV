@@ -1,0 +1,2 @@
+Model,Total Parameters,Trainable Parameters,Frozen Parameters,Trainable Percentage,Model Size (MiB)
+Mask R-CNN ResNet50-FPN,43922395,43699995,222400,99.49365238393763,167.95591354370117

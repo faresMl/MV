@@ -1,0 +1,22 @@
+{
+    "config": {
+        "size": 128,
+        "smoothing": "mean",
+        "enhancement": null,
+        "normalization": false,
+        "kernel_size": 7
+    },
+    "n_train": 2944,
+    "n_val": 736,
+    "feature_count": 444,
+    "val_accuracy": 0.16032608695652173,
+    "correct_predictions": 118,
+    "loading_ms_per_image": 2.171328711137137,
+    "preprocessing_ms_per_image": 2.576071153536497,
+    "extraction_ms_per_image": 39.43642361494117,
+    "preprocessing_extraction_ms_per_image": 42.012494768477666,
+    "standardization_seconds": 0.010297806999915338,
+    "prediction_ms_per_image": 0.08022739266305942,
+    "total_experiment_seconds": 162.69222759400054,
+    "experiment_name": "smoothing_mean_7"
+}

@@ -1,0 +1,29 @@
+{
+    "split": "train",
+    "config": {
+        "size": 128,
+        "smoothing": null,
+        "enhancement": "stretching",
+        "normalization": false,
+        "color_space": "HSV",
+        "gamma": 1.0
+    },
+    "feature_dimensions": {
+        "color": 90,
+        "lbp": 170,
+        "glcm": 40,
+        "hog": 8100,
+        "pooled_hog": 144
+    },
+    "timings": {
+        "n_images": 2944,
+        "feature_count": 8544,
+        "loading_seconds": 12.007523539998715,
+        "preprocessing_seconds": 5.69758188800165,
+        "extraction_seconds": 196.12838882800054,
+        "loading_ms_per_image": 4.078642506793042,
+        "preprocessing_ms_per_image": 1.9353199347831693,
+        "extraction_ms_per_image": 66.61969729211975,
+        "total_ms_per_image": 72.63365973369596
+    }
+}

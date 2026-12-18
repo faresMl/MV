@@ -1,0 +1,58 @@
+{
+    "split": "test",
+    "config": {
+        "method": "BoVW",
+        "resolution": [
+            224,
+            224
+        ],
+        "sift_config": {
+            "resolution": 224,
+            "color_space": "grayscale",
+            "resize": "direct_square",
+            "downsampling": "INTER_AREA",
+            "upsampling": "INTER_LINEAR",
+            "sift_parameters": {
+                "nfeatures": 0,
+                "nOctaveLayers": 3,
+                "contrastThreshold": 0.04,
+                "edgeThreshold": 10,
+                "sigma": 1.6
+            },
+            "descriptor_dimension": 128,
+            "opencv_version": "5.0.0"
+        },
+        "vocabulary_size": 100,
+        "vocabulary_fitting": "TRAIN only",
+        "sampling_limit": 200,
+        "sampling_seed": 42,
+        "kmeans_config": {
+            "init": "k-means++",
+            "n_init": 3,
+            "max_iter": 100,
+            "tol": 0.0001,
+            "random_state": 42,
+            "algorithm": "lloyd"
+        },
+        "assignment": "squared_euclidean",
+        "normalization": "L1",
+        "empty_histogram": "zeros",
+        "dtype": "float32",
+        "selection_metric": "1NN_VAL_accuracy",
+        "selected_val_accuracy": 0.07065217391304347
+    },
+    "timings": {
+        "n_images": 3669,
+        "feature_count": 100,
+        "loading_seconds": 22.297651109999606,
+        "preprocessing_seconds": 8.56321500895956,
+        "sift_seconds": 105.07596502499564,
+        "histogram_seconds": 7.05211013600001,
+        "extraction_seconds": 112.12807516099565,
+        "total_seconds": 142.98894127995482,
+        "extraction_ms_per_image": 30.560936266283907,
+        "total_ms_per_image": 38.972183505029925,
+        "empty_images": 0,
+        "feature_memory_bytes": 1467600
+    }
+}

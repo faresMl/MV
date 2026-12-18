@@ -1,0 +1,152 @@
+[
+    {
+        "trial_number": 1,
+        "trial_name": "trial_01",
+        "config": {
+            "learning_rate": 0.00020650383014262207,
+            "weight_decay": 0.00020731719263694523,
+            "batch_size": 32,
+            "dropout": 0.5,
+            "label_smoothing": 0.0,
+            "unfrozen_stages": 3,
+            "max_epochs": 20,
+            "patience": 5,
+            "seed": 42
+        }
+    },
+    {
+        "trial_number": 2,
+        "trial_name": "trial_02",
+        "config": {
+            "learning_rate": 1.4454547118247541e-05,
+            "weight_decay": 0.008450201302139066,
+            "batch_size": 64,
+            "dropout": 0.4,
+            "label_smoothing": 0.1,
+            "unfrozen_stages": 3,
+            "max_epochs": 20,
+            "patience": 5,
+            "seed": 42
+        }
+    },
+    {
+        "trial_number": 3,
+        "trial_name": "trial_03",
+        "config": {
+            "learning_rate": 1.6506736516780375e-05,
+            "weight_decay": 0.00022446974525094094,
+            "batch_size": 32,
+            "dropout": 0.2,
+            "label_smoothing": 0.0,
+            "unfrozen_stages": 3,
+            "max_epochs": 20,
+            "patience": 5,
+            "seed": 42
+        }
+    },
+    {
+        "trial_number": 4,
+        "trial_name": "trial_04",
+        "config": {
+            "learning_rate": 0.00012413879512247904,
+            "weight_decay": 0.002939576994059532,
+            "batch_size": 32,
+            "dropout": 0.3,
+            "label_smoothing": 0.05,
+            "unfrozen_stages": 1,
+            "max_epochs": 20,
+            "patience": 5,
+            "seed": 42
+        }
+    },
+    {
+        "trial_number": 5,
+        "trial_name": "trial_05",
+        "config": {
+            "learning_rate": 8.754330088904168e-05,
+            "weight_decay": 1.554002697432926e-05,
+            "batch_size": 64,
+            "dropout": 0.5,
+            "label_smoothing": 0.05,
+            "unfrozen_stages": 2,
+            "max_epochs": 20,
+            "patience": 5,
+            "seed": 42
+        }
+    },
+    {
+        "trial_number": 6,
+        "trial_name": "trial_06",
+        "config": {
+            "learning_rate": 0.00019407443525214273,
+            "weight_decay": 0.00011576516747459546,
+            "batch_size": 16,
+            "dropout": 0.5,
+            "label_smoothing": 0.05,
+            "unfrozen_stages": 3,
+            "max_epochs": 20,
+            "patience": 5,
+            "seed": 42
+        }
+    },
+    {
+        "trial_number": 7,
+        "trial_name": "trial_07",
+        "config": {
+            "learning_rate": 0.00021011168876407442,
+            "weight_decay": 3.8363314625091895e-05,
+            "batch_size": 32,
+            "dropout": 0.3,
+            "label_smoothing": 0.05,
+            "unfrozen_stages": 1,
+            "max_epochs": 20,
+            "patience": 5,
+            "seed": 42
+        }
+    },
+    {
+        "trial_number": 8,
+        "trial_name": "trial_08",
+        "config": {
+            "learning_rate": 1.8286610684257676e-05,
+            "weight_decay": 0.0011198164932559394,
+            "batch_size": 64,
+            "dropout": 0.4,
+            "label_smoothing": 0.05,
+            "unfrozen_stages": 3,
+            "max_epochs": 20,
+            "patience": 5,
+            "seed": 42
+        }
+    },
+    {
+        "trial_number": 9,
+        "trial_name": "trial_09",
+        "config": {
+            "learning_rate": 3.577400061571728e-05,
+            "weight_decay": 0.0001292346937795107,
+            "batch_size": 16,
+            "dropout": 0.3,
+            "label_smoothing": 0.15,
+            "unfrozen_stages": 1,
+            "max_epochs": 20,
+            "patience": 5,
+            "seed": 42
+        }
+    },
+    {
+        "trial_number": 10,
+        "trial_name": "trial_10",
+        "config": {
+            "learning_rate": 1.6623893214572757e-05,
+            "weight_decay": 0.0002673712944665897,
+            "batch_size": 16,
+            "dropout": 0.2,
+            "label_smoothing": 0.1,
+            "unfrozen_stages": 3,
+            "max_epochs": 20,
+            "patience": 5,
+            "seed": 42
+        }
+    }
+]

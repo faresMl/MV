@@ -1,0 +1,35 @@
+{
+    "dataset": "Oxford-IIIT Pet",
+    "n_train": 2944,
+    "n_val": 736,
+    "descriptor": {
+        "color": 90,
+        "lbp": 170,
+        "glcm": 40,
+        "pooled_hog": 144,
+        "total": 444
+    },
+    "classifier": "1-NN",
+    "distance": "Euclidean",
+    "feature_standardization": "Fitted on TRAIN only",
+    "experimental_strategy": "Sequential one-factor-at-a-time selection",
+    "unique_configurations": 32,
+    "test_used_for_selection": false,
+    "selection_criterion": "Highest validation accuracy",
+    "final_preprocessing_config": {
+        "size": 128,
+        "smoothing": null,
+        "enhancement": "stretching",
+        "normalization": false,
+        "color_space": "HSV",
+        "gamma": 1.0
+    },
+    "final_val_accuracy": 0.19429347826086957,
+    "correct_predictions": 143,
+    "limitations": [
+        "Preprocessing was selected using the compact 444-dimensional combined descriptor.",
+        "Full HOG was excluded from preprocessing selection but retained for final comparisons.",
+        "Interactions between preprocessing parameters were not exhaustively investigated.",
+        "The selected configuration is not necessarily optimal for every individual descriptor."
+    ]
+}

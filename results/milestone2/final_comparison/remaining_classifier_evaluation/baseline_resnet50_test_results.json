@@ -1,0 +1,14 @@
+{
+    "Model": "ResNet-50",
+    "Test Samples": 3669,
+    "TEST Accuracy (%)": 89.99727446170618,
+    "TEST Macro F1": 0.8977099739029359,
+    "TEST Loss": 0.3533177442074992,
+    "Correct Predictions": 3302,
+    "Incorrect Predictions": 367,
+    "TEST Inference Time (ms/image)": 3.2062124597986577,
+    "Hardware": "Tesla T4",
+    "Evaluation Batch Size": 32,
+    "Precision": "FP32",
+    "Timing Scope": "Synchronized model forward pass only"
+}

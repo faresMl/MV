@@ -1,0 +1,23 @@
+{
+    "config": {
+        "size": 128,
+        "smoothing": "gaussian",
+        "enhancement": null,
+        "normalization": false,
+        "kernel_size": 5,
+        "sigma": 2.0
+    },
+    "n_train": 2944,
+    "n_val": 736,
+    "feature_count": 444,
+    "val_accuracy": 0.1644021739130435,
+    "correct_predictions": 121,
+    "loading_ms_per_image": 2.202901389121646,
+    "preprocessing_ms_per_image": 2.5686463673796722,
+    "extraction_ms_per_image": 39.5223119516335,
+    "preprocessing_extraction_ms_per_image": 42.090958319013176,
+    "standardization_seconds": 0.009963127000446548,
+    "prediction_ms_per_image": 0.09493370652204129,
+    "total_experiment_seconds": 163.10785061099978,
+    "experiment_name": "smoothing_gaussian_5_sigma_2.0"
+}

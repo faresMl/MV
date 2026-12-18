@@ -1,0 +1,8 @@
+{
+    "size": 128,
+    "smoothing": null,
+    "enhancement": "stretching",
+    "normalization": false,
+    "color_space": "HSV",
+    "gamma": 1.0
+}

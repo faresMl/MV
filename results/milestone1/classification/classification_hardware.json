@@ -1,0 +1,9 @@
+{
+    "device": "CPU",
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "available_logical_cpus": 2,
+    "threads_used": 2,
+    "python_version": "3.13.18",
+    "numpy_version": "2.4.6",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39"
+}

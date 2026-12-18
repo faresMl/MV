@@ -1,0 +1,10 @@
+feature_count,method,selected_count,selected_share_percent
+20,handcrafted,0,0.0
+20,transformer,20,100.0
+20,bovw,0,0.0
+50,handcrafted,0,0.0
+50,transformer,50,100.0
+50,bovw,0,0.0
+100,handcrafted,0,0.0
+100,transformer,100,100.0
+100,bovw,0,0.0

@@ -1,0 +1,138 @@
+{
+    "config": {
+        "method": "BoVW",
+        "resolution": [
+            224,
+            224
+        ],
+        "sift_config": {
+            "resolution": 224,
+            "color_space": "grayscale",
+            "resize": "direct_square",
+            "downsampling": "INTER_AREA",
+            "upsampling": "INTER_LINEAR",
+            "sift_parameters": {
+                "nfeatures": 0,
+                "nOctaveLayers": 3,
+                "contrastThreshold": 0.04,
+                "edgeThreshold": 10,
+                "sigma": 1.6
+            },
+            "descriptor_dimension": 128,
+            "opencv_version": "5.0.0"
+        },
+        "vocabulary_size": 100,
+        "vocabulary_fitting": "TRAIN only",
+        "sampling_limit": 200,
+        "sampling_seed": 42,
+        "kmeans_config": {
+            "init": "k-means++",
+            "n_init": 3,
+            "max_iter": 100,
+            "tol": 0.0001,
+            "random_state": 42,
+            "algorithm": "lloyd"
+        },
+        "assignment": "squared_euclidean",
+        "normalization": "L1",
+        "empty_histogram": "zeros",
+        "dtype": "float32",
+        "selection_metric": "1NN_VAL_accuracy",
+        "selected_val_accuracy": 0.07065217391304347
+    },
+    "total_images": 7349,
+    "feature_count": 100,
+    "split_timings": {
+        "train": {
+            "n_images": 2944,
+            "feature_count": 100,
+            "loading_seconds": 14.322788270995943,
+            "preprocessing_seconds": 6.455231121997144,
+            "sift_seconds": 81.41512659899786,
+            "histogram_seconds": 10.263096039000175,
+            "extraction_seconds": 91.67822263799803,
+            "total_seconds": 112.45624203099112,
+            "extraction_ms_per_image": 31.140700624319983,
+            "total_ms_per_image": 38.19845177683123,
+            "empty_images": 0,
+            "feature_memory_bytes": 1177600
+        },
+        "val": {
+            "n_images": 736,
+            "feature_count": 100,
+            "loading_seconds": 3.389856988001384,
+            "preprocessing_seconds": 1.717260612999553,
+            "sift_seconds": 21.911449810001272,
+            "histogram_seconds": 0.7486330619999535,
+            "extraction_seconds": 22.660082872001226,
+            "total_seconds": 27.767200473002163,
+            "extraction_ms_per_image": 30.788156076088622,
+            "total_ms_per_image": 37.72717455570946,
+            "empty_images": 0,
+            "feature_memory_bytes": 294400
+        },
+        "test": {
+            "n_images": 3669,
+            "feature_count": 100,
+            "loading_seconds": 22.297651109999606,
+            "preprocessing_seconds": 8.56321500895956,
+            "sift_seconds": 105.07596502499564,
+            "histogram_seconds": 7.05211013600001,
+            "extraction_seconds": 112.12807516099565,
+            "total_seconds": 142.98894127995482,
+            "extraction_ms_per_image": 30.560936266283907,
+            "total_ms_per_image": 38.972183505029925,
+            "empty_images": 0,
+            "feature_memory_bytes": 1467600
+        }
+    },
+    "total_extraction_seconds": 226.4663806709949,
+    "total_pipeline_seconds": 283.2123837839481,
+    "average_extraction_ms_per_image": 30.815945117838467,
+    "average_pipeline_ms_per_image": 38.53754031622643,
+    "total_feature_memory_bytes": 2939600,
+    "selected_vocabulary_fitting_seconds": 295.39314081,
+    "all_vocabularies_fitting_seconds": 2187.9782896630004,
+    "vocabulary_selection_results": [
+        {
+            "vocabulary_size": 100,
+            "feature_count": 100,
+            "correct_predictions": 52,
+            "val_images": 736,
+            "val_accuracy": 0.07065217391304347,
+            "val_accuracy_percent": 7.065217391304348,
+            "inertia": 45089968128.0,
+            "fitting_seconds": 295.39314081,
+            "train_histogram_ms_per_image": 3.4861059915082113,
+            "val_histogram_ms_per_image": 1.0171644864129803,
+            "prediction_ms_per_image": 0.1115227540760375
+        },
+        {
+            "vocabulary_size": 200,
+            "feature_count": 200,
+            "correct_predictions": 47,
+            "val_images": 736,
+            "val_accuracy": 0.06385869565217392,
+            "val_accuracy_percent": 6.385869565217392,
+            "inertia": 41937899520.0,
+            "fitting_seconds": 548.9183460910001,
+            "train_histogram_ms_per_image": 1.7492056114129493,
+            "val_histogram_ms_per_image": 1.7365313111414677,
+            "prediction_ms_per_image": 0.09516068070626182
+        },
+        {
+            "vocabulary_size": 500,
+            "feature_count": 500,
+            "correct_predictions": 40,
+            "val_images": 736,
+            "val_accuracy": 0.05434782608695652,
+            "val_accuracy_percent": 5.434782608695652,
+            "inertia": 38249062400.0,
+            "fitting_seconds": 1343.6668027620003,
+            "train_histogram_ms_per_image": 4.966379888926545,
+            "val_histogram_ms_per_image": 3.564024743206534,
+            "prediction_ms_per_image": 0.19234238451096405
+        }
+    ],
+    "test_accuracy_evaluated": false
+}

@@ -1,0 +1,14 @@
+{
+    "m1_recorded_classification_configurations": 81,
+    "m1_matched_classification_configurations": 81,
+    "m1_unmatched_classification_configurations": 0,
+    "m1_all_classification_configurations_complete": true,
+    "mrmr_configurations": 3,
+    "bovw_configurations": 3,
+    "m2_classification_configurations": 18,
+    "m1_training_time_recorded": false,
+    "m1_model_storage_is_estimated": true,
+    "timing_scope": "M1 cached-feature CPU prediction and M2 GPU model forward timing are not directly equivalent.",
+    "additional_training": false,
+    "additional_inference": false
+}

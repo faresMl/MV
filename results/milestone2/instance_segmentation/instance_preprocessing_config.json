@@ -1,0 +1,59 @@
+{
+    "dataset": "Oxford-IIIT Pet",
+    "original_train_images": 2944,
+    "original_validation_images": 736,
+    "original_test_images": 3669,
+    "train_images": 2937,
+    "validation_images": 736,
+    "test_images": 3662,
+    "excluded_train_images": 7,
+    "excluded_validation_images": 0,
+    "excluded_test_images": 7,
+    "total_excluded_images": 14,
+    "original_split_files_preserved": true,
+    "original_dataset_files_preserved": true,
+    "annotation_integrity_validation": {
+        "all_original_annotations_checked": true,
+        "require_valid_trimap_labels": true,
+        "require_image_mask_alignment": true,
+        "require_original_pet_pixels": true,
+        "require_resized_pet_pixels": true,
+        "require_valid_bounding_box": true,
+        "invalid_annotation_policy": "Exclude from instance segmentation only",
+        "augmentation_fallback": "Use deterministic preprocessing if augmentation removes all pet pixels"
+    },
+    "image_size": [
+        256,
+        256
+    ],
+    "image_interpolation": "Bicubic",
+    "mask_interpolation": "Nearest Neighbor",
+    "foreground_class": "Pet",
+    "num_classes": 2,
+    "foreground_class_id": 1,
+    "background_class_id": 0,
+    "original_pet_trimap_value": 1,
+    "border_included": false,
+    "bounding_box_format": "XYXY",
+    "maximum_box_coordinates": "Exclusive",
+    "instances_per_image": 1,
+    "external_normalization": false,
+    "image_value_range": [
+        0,
+        1
+    ],
+    "training_augmentation": {
+        "horizontal_flip_probability": 0.5,
+        "rotation_degrees": [
+            -10,
+            10
+        ],
+        "brightness": 0.2,
+        "contrast": 0.2,
+        "saturation": 0.1
+    },
+    "batch_size": 4,
+    "num_workers": 2,
+    "seed": 42,
+    "annotation_audit_time_seconds": 19.89794991200006
+}

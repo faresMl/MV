@@ -1,0 +1,23 @@
+{
+    "config": {
+        "size": 128,
+        "smoothing": null,
+        "enhancement": "stretching",
+        "normalization": false,
+        "color_space": "RGB",
+        "gamma": 2.0
+    },
+    "n_train": 2944,
+    "n_val": 736,
+    "feature_count": 444,
+    "val_accuracy": 0.18206521739130435,
+    "correct_predictions": 134,
+    "loading_ms_per_image": 2.4312825926630386,
+    "preprocessing_ms_per_image": 1.4496209671120674,
+    "extraction_ms_per_image": 40.432968852433476,
+    "preprocessing_extraction_ms_per_image": 41.882589819545544,
+    "standardization_seconds": 0.01456475600025442,
+    "prediction_ms_per_image": 0.09630855842478132,
+    "total_experiment_seconds": 163.19136383800105,
+    "experiment_name": "enhancement_stretching_RGB_gamma_2.0"
+}

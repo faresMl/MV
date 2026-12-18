@@ -1,0 +1,51 @@
+{
+    "structure": "JSON array of feature objects",
+    "indexing": "zero-based column indices",
+    "fields": {
+        "index": "Column index in the corresponding matrix",
+        "name": "Unique feature identifier",
+        "method": "Feature extraction method",
+        "family": "Feature family",
+        "computation": "Mathematical or algorithmic description",
+        "preprocessing": "Preprocessing and extraction settings",
+        "resolution": "Image height and width",
+        "method_index": "Original column index; ALL dictionary only"
+    },
+    "feature_ranges": {
+        "color": {
+            "start": 0,
+            "end_exclusive": 90,
+            "count": 90
+        },
+        "lbp": {
+            "start": 90,
+            "end_exclusive": 260,
+            "count": 170
+        },
+        "glcm": {
+            "start": 260,
+            "end_exclusive": 300,
+            "count": 40
+        },
+        "hog": {
+            "start": 300,
+            "end_exclusive": 8400,
+            "count": 8100
+        },
+        "pooled_hog": {
+            "start": 8400,
+            "end_exclusive": 8544,
+            "count": 144
+        },
+        "swin_tiny": {
+            "start": 8544,
+            "end_exclusive": 9312,
+            "count": 768
+        },
+        "sift_bovw": {
+            "start": 9312,
+            "end_exclusive": 9412,
+            "count": 100
+        }
+    }
+}

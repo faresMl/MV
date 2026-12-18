@@ -1,0 +1,116 @@
+{
+    "dataset": "Oxford-IIIT Pet",
+    "total_images": 7349,
+    "classes": 37,
+    "split_sizes": {
+        "train": 2944,
+        "val": 736,
+        "test": 3669
+    },
+    "original_feature_count": 9412,
+    "best_feature_set_by_val": "transformer",
+    "classification_comparison": [
+        {
+            "representation": "ALL",
+            "feature_count": 9412,
+            "classifier_k": 15,
+            "metric": "cosine",
+            "val_accuracy": 0.5339673913043478,
+            "test_accuracy": 0.5034069228672663,
+            "val_macro_f1": 0.5348999132897575,
+            "test_macro_f1": 0.5023714531456488
+        },
+        {
+            "representation": "Transformer",
+            "feature_count": 768,
+            "classifier_k": 5,
+            "metric": "cosine",
+            "val_accuracy": 0.9225543478260868,
+            "test_accuracy": 0.9013355137639684,
+            "val_macro_f1": 0.9223034500100196,
+            "test_macro_f1": 0.8992803457215822
+        },
+        {
+            "representation": "mRMR-20",
+            "feature_count": 20,
+            "classifier_k": 15,
+            "metric": "cosine",
+            "val_accuracy": 0.8179347826086957,
+            "test_accuracy": 0.8059416734805124,
+            "val_macro_f1": 0.8078228652638592,
+            "test_macro_f1": 0.8005901613152162
+        },
+        {
+            "representation": "mRMR-50",
+            "feature_count": 50,
+            "classifier_k": 15,
+            "metric": "cosine",
+            "val_accuracy": 0.8668478260869565,
+            "test_accuracy": 0.8689016080675933,
+            "val_macro_f1": 0.861968253073977,
+            "test_macro_f1": 0.8635971535973208
+        },
+        {
+            "representation": "mRMR-100",
+            "feature_count": 100,
+            "classifier_k": 15,
+            "metric": "cosine",
+            "val_accuracy": 0.8899456521739131,
+            "test_accuracy": 0.8920686835650041,
+            "val_macro_f1": 0.8877563507952754,
+            "test_macro_f1": 0.8889310381609008
+        }
+    ],
+    "best_mrmr": {
+        "feature_count": 100,
+        "classifier_k": 15,
+        "metric": "cosine",
+        "selected_on_val": true,
+        "val_accuracy": 0.8899456521739131,
+        "test_accuracy": 0.8920686835650041,
+        "val_macro_f1": 0.8877563507952754,
+        "test_macro_f1": 0.8889310381609008,
+        "selection_seconds": 681.8778516500001,
+        "handcrafted_features": 0,
+        "transformer_features": 100,
+        "bovw_features": 0,
+        "dimensionality_reduction_percent": 98.93752656183595,
+        "val_prediction_ms_per_image": 0.9653155244566476,
+        "test_prediction_ms_per_image": 0.35089675279377686,
+        "total_feature_memory_bytes": 5879200
+    },
+    "mrmr_configuration": {
+        "package": "mrmr-selection",
+        "version": "0.2.8",
+        "function": "mrmr_classif",
+        "relevance": "f",
+        "redundancy": "c",
+        "denominator": "mean",
+        "only_same_domain": false,
+        "formulation": "FCQ",
+        "feature_counts": [
+            20,
+            50,
+            100
+        ],
+        "fit_split": "train",
+        "selection_metric": "VAL accuracy",
+        "selection_tie_breaking": "fewer features",
+        "independent_fitting_runs": true
+    },
+    "all_classifier_configuration": {
+        "k": 15,
+        "metric": "cosine"
+    },
+    "required_tables": [
+        "table_1_1.csv",
+        "table_1_2.csv",
+        "table_1_3.csv",
+        "table_1_4.csv",
+        "table_1_5.csv"
+    ],
+    "experimental_work_complete": true,
+    "demo_notebook_complete": true,
+    "report_complete": false,
+    "test_based_selection": false
+}
